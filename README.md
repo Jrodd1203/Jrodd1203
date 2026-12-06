@@ -6,5 +6,5 @@ I build AI voice agents and fintech tools. On the hardware side I've built [benc
 
 Looking for a summer 2027 internship.
 
-[LinkedIn](https://www.linkedin.com/in/jrodd1203) · [Email](mailto:jrodd0305@gmail.com) · [x](https://x.com/Jrodd0305)
+[LinkedIn](https://www.linkedin.com/in/jrodd1203) · [Email](mailto:jrodd0305@gmail.com) · [X](https://x.com/Jrodd0305)
 
